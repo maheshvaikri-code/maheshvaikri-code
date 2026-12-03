@@ -22,7 +22,7 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 | **RudraMem** | Deterministic agentic memory — 85.4% LongMemEval, 13× faster ingestion, zero LLM extraction calls | coming soon |
 | **[SnapLLM](https://github.com/snapllm/snapllm)** | Multi-model serving — sub-ms model switching, 20B inference on CPU at ~38 tok/s | — |
 
-**In the lab:** UniPass (forward-only training) · ZiZu (governance-first agent platform) · Radically (distributed multi-modal inference)
+
 
 **ISON** [![ison-py downloads](https://static.pepy.tech/badge/ison-py)](https://pepy.tech/projects/ison-py) · **ISONGraph** [![ison-py downloads](https://static.pepy.tech/badge/ison-graph)](https://pepy.tech/projects/ison-graph) · **MAPLE** [![maple-oss downloads](https://static.pepy.tech/badge/maple-oss)](https://pepy.tech/projects/maple-oss) · **RudraDB** [![rudradb-opin downloads](https://static.pepy.tech/badge/rudradb-opin)](https://pepy.tech/projects/rudradb-opin) · **Contexel** [![rudradb-opin downloads](https://static.pepy.tech/badge/contexel)](https://pepy.tech/projects/contexel)
 ## 📄 Research
