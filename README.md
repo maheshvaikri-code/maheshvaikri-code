@@ -32,7 +32,7 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 
 ## 🤝 Connect 
 
-[LinkedIn](https://www.linkedin.com/in/maheshvaikri) · [rudradb.com](https://rudradb.com) · [ison.dev](https://ison.dev) · [graph.ison.dev](https://graph.ison.dev) · [mapeleagent.org](https://mapeleagent.org)
+[LinkedIn](https://www.linkedin.com/in/maheshvaikri) · [rudradb.com](https://rudradb.com) · [ison.dev](https://ison.dev) · [graph.ison.dev](https://graph.ison.dev) · [mapleagent.org](https://mapleagent.org)
 
 <img width="1200" height="630" alt="maheshvaikri-code" src="https://github.com/user-attachments/assets/5371403b-0a21-4a0d-93f7-fab14d4df0a5" />
 
