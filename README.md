@@ -26,6 +26,18 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 
 
 **ISON** [![ison-py downloads](https://static.pepy.tech/badge/ison-py)](https://pepy.tech/projects/ison-py) · **ISONGraph** [![ison-py downloads](https://static.pepy.tech/badge/ison-graph)](https://pepy.tech/projects/ison-graph) · **MAPLE** [![maple-oss downloads](https://static.pepy.tech/badge/maple-oss)](https://pepy.tech/projects/maple-oss) · **RudraDB** [![rudradb-opin downloads](https://static.pepy.tech/badge/rudradb-opin)](https://pepy.tech/projects/rudradb-opin) · **Contexel** [![rudradb-opin downloads](https://static.pepy.tech/badge/contexel)](https://pepy.tech/projects/contexel)
+## 🧭 Explore the wider stack
+
+Start with the [Agentic Stack Cookbook](https://github.com/maheshvaikri-code/agentic-stack-cookbook): executable, offline recipes for trustworthy agentic AI.
+
+- [Doctrine](https://github.com/maheshvaikri-code/doctrine) — a gated engineering layer for AI coding agents (developer preview).
+- [VioletFish](https://github.com/maheshvaikri-code/violetfish) — an agent kill switch powered by KillHook (pre-release; tested on Linux).
+- [OpenGuide](https://github.com/maheshvaikri-code/openguide) — research on behavioral control for AI agents.
+- [STIX](https://github.com/maheshvaikri-code/stix) — policy enforcement and evidence for agent actions.
+- [Agent Memory](https://github.com/maheshvaikri-code/agent-memory) — persistent graph-based memory for coding agents using ISONGraph.
+- [Meta-Sealing](https://github.com/maheshvaikri-code/metasealing) — verifiable seals across the AI lifecycle.
+- [ShieldiumAI](https://github.com/maheshvaikri-code/shieldium) — a beta privacy-preserving Python data-plane SDK.
+
 ## 📄 Research
 
 11 publications on AI governance, privacy-preserving ML, agent memory, and multi-agent systems — [Google Scholar](https://scholar.google.com/citations?user=YV8i1eoAAAAJ)
