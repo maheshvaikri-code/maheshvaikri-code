@@ -31,10 +31,10 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 Start with the [Agentic Stack Cookbook](https://github.com/maheshvaikri-code/agentic-stack-cookbook): executable, offline recipes for trustworthy agentic AI.
 
 - [KillHook](https://github.com/killhook/killhook) — an experimental stop-order and outcome-reporting protocol (individual Internet-Draft).
+- [VioletFish](https://github.com/maheshvaikri-code/violetfish) — an agent kill switch powered by KillHook (pre-release; tested on Linux).
 - [AgentOutlaw](https://github.com/agent-outlaw/agentoutlaw) — a benchmark for evaluating agent stop mechanisms (no release yet).
 - [RudraDB-Opin examples](https://github.com/Rudra-DB/rudradb-opin-examples) — examples for the free version of RudraDB-Opin.
 - [Doctrine](https://github.com/maheshvaikri-code/doctrine) — a gated engineering layer for AI coding agents (developer preview).
-- [VioletFish](https://github.com/maheshvaikri-code/violetfish) — an agent kill switch powered by KillHook (pre-release; tested on Linux).
 - [OpenGuide](https://github.com/maheshvaikri-code/openguide) — research on behavioral control for AI agents.
 - [STIX](https://github.com/maheshvaikri-code/stix) — policy enforcement and evidence for agent actions.
 - [Agent Memory](https://github.com/maheshvaikri-code/agent-memory) — persistent graph-based memory for coding agents using ISONGraph.
