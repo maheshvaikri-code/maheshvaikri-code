@@ -21,7 +21,7 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 | **[RudraDB](https://rudradb.com)** | Relationship-aware vector + knowledge-graph database | `pip install rudradb-opin` |
 | **[Contexel](https://github.com/maheshvaikri-code/contexel)** | Deterministic context-economy stages for code-writing agents — dedupe, relevance scoring, token budgets | `pip install contexel` |
 | **RudraMem** | Deterministic agentic memory — 85.4% LongMemEval, 13× faster ingestion, zero LLM extraction calls | coming soon |
-| **[SnapLLM](https://github.com/snapllm/snapllm)** | Multi-model serving — sub-ms model switching, 20B inference on CPU at ~38 tok/s | — |
+| **[SnapLLM](https://github.com/maheshvaikri-code/snapllm)** | Local multi-model inference via desktop UI, CLI and API | — |
 
 
 
@@ -30,6 +30,9 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 
 Start with the [Agentic Stack Cookbook](https://github.com/maheshvaikri-code/agentic-stack-cookbook): executable, offline recipes for trustworthy agentic AI.
 
+- [KillHook](https://github.com/killhook/killhook) — an experimental stop-order and outcome-reporting protocol (individual Internet-Draft).
+- [AgentOutlaw](https://github.com/agent-outlaw/agentoutlaw) — a benchmark for evaluating agent stop mechanisms (no release yet).
+- [RudraDB-Opin examples](https://github.com/Rudra-DB/rudradb-opin-examples) — examples for the free version of RudraDB-Opin.
 - [Doctrine](https://github.com/maheshvaikri-code/doctrine) — a gated engineering layer for AI coding agents (developer preview).
 - [VioletFish](https://github.com/maheshvaikri-code/violetfish) — an agent kill switch powered by KillHook (pre-release; tested on Linux).
 - [OpenGuide](https://github.com/maheshvaikri-code/openguide) — research on behavioral control for AI agents.
