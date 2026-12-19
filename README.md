@@ -16,7 +16,7 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 | Project | What it does | Install |
 |---------|--------------|---------|
 | **[ISON](https://github.com/ISON-format/ison)** | Token-efficient data format for LLMs — the JSON alternative for AI workflows | `pip install ison-py` |
-| **[ISONGraph](https://github.com/isongraph/isongraph)** | Property graphs for LLM context — ~70% token savings, 92% traversal accuracy | `pip install isongraph` |
+| **[ISONGraph](https://github.com/ISON-format/isongraph)** | Multi-language property graph for LLM and AI applications, with ISON persistence and ISONQL | `pip install ison-graph` |
 | **[MAPLE](https://github.com/maheshvaikri-code/maple-oss)** | Multi-agent protocol engine — typed messages, resource negotiation, `Result<T,E>` error handling | `pip install maple-oss` |
 | **[RudraDB](https://rudradb.com)** | Relationship-aware vector + knowledge-graph database | `pip install rudradb-opin` |
 | **[Contexel](https://github.com/maheshvaikri-code/contexel)** | Deterministic context-economy stages for code-writing agents — dedupe, relevance scoring, token budgets | `pip install contexel` |
@@ -37,6 +37,8 @@ Start with the [Agentic Stack Cookbook](https://github.com/maheshvaikri-code/age
 - [Agent Memory](https://github.com/maheshvaikri-code/agent-memory) — persistent graph-based memory for coding agents using ISONGraph.
 - [Meta-Sealing](https://github.com/maheshvaikri-code/metasealing) — verifiable seals across the AI lifecycle.
 - [ShieldiumAI](https://github.com/maheshvaikri-code/shieldium) — a beta privacy-preserving Python data-plane SDK.
+- [ISONGraphExt](https://github.com/ISON-format/isongraph-ext) — offline companion files for graph identity, provenance, and views (alpha).
+- [ISONGraph Visualize](https://github.com/ISON-format/isongraphviz) — a deterministic graph visualization pipeline (draft).
 
 ## 📄 Research
 
