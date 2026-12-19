@@ -1,4 +1,5 @@
-<img width="1584" height="396" alt="maheshvaikri-code-skillden-banner" src="https://github.com/user-attachments/assets/9df9d2ee-ce20-42a6-be75-8696ab9bffde" />
+<img width="1584" height="396" alt="maheshvaikri-code-skillden-banner" src="https://github.com/user-attachments/assets/5d0e4615-37da-4e68-8906-a062e58def22" />
+
 
 
 # Hi, I'm Mahesh Vaikri 👋
@@ -31,9 +32,9 @@ I build open infrastructure for trustworthy agentic AI. One principle behind eve
 
 ## 🤝 Connect 
 
-[LinkedIn](https://www.linkedin.com/in/maheshvaikri) · [rudradb.com](https://rudradb.com) · [ison.dev](https://ison.dev) · [graph.ison.dev](https://graph.ison.dev)
+[LinkedIn](https://www.linkedin.com/in/maheshvaikri) · [rudradb.com](https://rudradb.com) · [ison.dev](https://ison.dev) · [graph.ison.dev](https://graph.ison.dev) · [mapeleagent.org](https://mapeleagent.org)
 
-<img width="1200" height="630" alt="maheshvaikri-code" src="https://github.com/user-attachments/assets/b54ec31a-afcf-4a02-927b-43c1d9b06dc8" />
+<img width="1200" height="630" alt="maheshvaikri-code" src="https://github.com/user-attachments/assets/5371403b-0a21-4a0d-93f7-fab14d4df0a5" />
 
 ## 🤝 To Verify click (https://veridential.com/v/SG-E3XU-N7RJ)
 
