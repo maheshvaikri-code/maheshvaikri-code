@@ -1,5 +1,4 @@
-<img width="1584" height="396" alt="maheshvaikri-code-skillden-banner" src="https://github.com/user-attachments/assets/5d0e4615-37da-4e68-8906-a062e58def22" />
-
+<img width="1584" height="396" alt="maheshvaikri-code-skillden-banner" src="https://github.com/user-attachments/assets/738b6a71-bfd2-4551-9161-5f4348fdd85a" />
 
 
 # Hi, I'm Mahesh Vaikri 👋
@@ -51,7 +50,7 @@ Start with the [Agentic Stack Cookbook](https://github.com/maheshvaikri-code/age
 
 [LinkedIn](https://www.linkedin.com/in/maheshvaikri) · [rudradb.com](https://rudradb.com) · [ison.dev](https://ison.dev) · [graph.ison.dev](https://graph.ison.dev) · [mapleagent.org](https://mapleagent.org)
 
-<img width="1200" height="630" alt="maheshvaikri-code" src="https://github.com/user-attachments/assets/5371403b-0a21-4a0d-93f7-fab14d4df0a5" />
+<img width="1200" height="630" alt="maheshvaikri-code" src="https://github.com/user-attachments/assets/bfc6c4cb-997e-49c5-b4b0-17bccaaaeac0" />
 
 ## 🤝 To Verify click (https://veridential.com/v/SG-E3XU-N7RJ)
 
